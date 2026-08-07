@@ -5,6 +5,8 @@ A tactical sensor fusion display combining 360° LiDAR room scanning and 24GHz m
 ![Platform](https://img.shields.io/badge/platform-ESP32--P4-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
+<img width="1512" height="2016" alt="image1" src="https://github.com/user-attachments/assets/e48ebdd8-7acf-4739-a3ad-772a0dd8e97f" />
+<img width="2142" height="2856" alt="image0" src="https://github.com/user-attachments/assets/f8ea1677-8623-4d07-b923-27f60fe335c3" />
 
 ---
 
