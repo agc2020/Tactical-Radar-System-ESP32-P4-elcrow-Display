@@ -215,6 +215,5 @@ Inspired by prior work on the DFRobot C4001 mmWave radar (SEN0609) with Arduino 
 
 ---
 
-*Made in Bochum 🇩🇪*
 
 
